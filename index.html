@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Noche de Agradecimiento - El Rincón de Mariana</title>
+
+    <!-- Open Graph para WhatsApp -->
+    <meta property="og:title" content="🥂 Noche de Agradecimiento - El Rincón de Mariana">
+    <meta property="og:description" content="Un brindis como premio a tu fidelidad. Obsequios, sabor y buena compañía. ¡Te esperamos el 30 de diciembre!">
+    <meta property="og:image" content="https://margus20.github.io/brindis-mariana/og-image.jpg">
+    <meta property="og:url" content="https://margus20.github.io/brindis-mariana/">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Great+Vibes&family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Estilos (módulo separado) -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Lógica (módulo separado) -->
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="bg-particles" id="particles"></div>
+    <div class="sparkle-container" id="sparkles"></div>
+    <div class="confetti-container" id="confetti"></div>
+
+    <div class="main-container">
+        <div class="logo-container">
+            <div class="logo-chef"></div>
+            <div class="logo-text">EL RINCÓN DE MARIANA</div>
+            <div class="logo-slogan">¡El sabor que provoca!</div>
+        </div>
+
+        <div class="intro-screen" id="introScreen">
+            <h1 class="intro-title">Noche de Agradecimiento</h1>
+            <p class="intro-subtitle">Porque tu fidelidad merece un brindis...</p>
+            <button class="btn-destapar" id="btnDestapar" onclick="iniciarBrindis()">
+                🎁 Destapar el Agradecimiento
+            </button>
+        </div>
+
+        <div class="champagne-section" id="champagneSection">
+            <div class="glass-container">
+                <div class="glass">
+                    <div class="glass-bowl">
+                        <div class="liquid" id="liquid">
+                            <div class="bubbles" id="bubbles"></div>
+                        </div>
+                    </div>
+                    <div class="glass-stem"></div>
+                    <div class="glass-base"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="event-info" id="eventInfo">
+            <h2 class="event-title">¡Gracias por Elegirnos!</h2>
+            <p class="event-subtitle">Cerramos el año brindando por ti, nuestro cliente más querido</p>
+
+            <!-- CUENTA REGRESIVA -->
+            <div class="countdown" id="countdown">
+                <div class="count-box">
+                    <div class="count-number" id="cd-days">--</div>
+                    <div class="count-label">Días</div>
+                </div>
+                <div class="count-box">
+                    <div class="count-number" id="cd-hours">--</div>
+                    <div class="count-label">Horas</div>
+                </div>
+                <div class="count-box">
+                    <div class="count-number" id="cd-minutes">--</div>
+                    <div class="count-label">Minutos</div>
+                </div>
+                <div class="count-box">
+                    <div class="count-number" id="cd-seconds">--</div>
+                    <div class="count-label">Segundos</div>
+                </div>
+            </div>
+            <div class="countdown-message" id="countdownMessage"></div>
+
+            <div class="fidelidad-badge">★ Premio a tu fidelidad ★</div>
+            <div class="glow-line"></div>
+
+            <div class="event-details">
+                <div class="detail-item">
+                    <div class="detail-label">📅 Fecha</div>
+                    <div class="detail-value">Miércoles 30 de Diciembre, 2026</div>
+                </div>
+                <div class="detail-item">
+                    <div class="detail-label">🕐 Hora</div>
+                    <div class="detail-value">A partir de las 7:00 P.M.</div>
+                </div>
+                <div class="detail-item">
+                    <div class="detail-label">📍 Lugar</div>
+                    <div class="detail-value">El Rincón de Mariana</div>
+                    <div style="font-size: 0.9rem; color: #d4a574; margin-top: 5px;">Guatire, Edo. Miranda</div>
+                </div>
+                <div class="detail-item">
+                    <div class="detail-label">🍔 Habrá</div>
+                    <div class="detail-value" style="font-size: 1.1rem;">Hamburguesas, perros calientes y cerveza fría</div>
+                </div>
+                <div class="obsequios">
+                    <div class="obsequios-label">🎁 Obsequios</div>
+                    <div class="obsequios-value">Sorpresas y detalles especiales durante toda la velada, como premio a tu fidelidad</div>
+                </div>
+            </div>
+
+            <div class="action-buttons">
+                <a href="https://wa.me/584129354244?text=¡Hola!%20Confirmo%20mi%20asistencia%20a%20la%20Noche%20de%20Agradecimiento%20de%20El%20Rincón%20de%20Mariana%20🥂🎁"
+                   class="btn-action btn-confirmar" target="_blank">
+                    ✅ Confirmar Asistencia
+                </a>
+                <a href="https://maps.google.com/?q=Guatire+Edo+Miranda+Venezuela"
+                   class="btn-action btn-ubicacion" target="_blank">
+                    📍 Ver Ubicación
+                </a>
+                <a href="#" class="btn-action btn-calendario" onclick="agregarCalendario(event)">
+                    📅 Agregar al Calendario
+                </a>
+            </div>
+
+            <div class="footer">
+                <div class="footer-text">¡Te esperamos!</div>
+                <div class="footer-phone">📞 0412-9354244</div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
