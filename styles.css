@@ -72,6 +72,18 @@ body {
 
 .logo-chef::before { content: '👨‍🍳'; font-size: 50px; }
 
+.logo-img {
+    width: 150px;
+    height: 150px;
+    display: block;
+    margin: 0 auto;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #d4a574;
+    box-shadow: 0 0 35px rgba(212, 165, 116, 0.45), 0 0 15px rgba(255, 215, 0, 0.25);
+    background: radial-gradient(circle, #2a1a0a 0%, #1a0f05 100%);
+}
+
 .logo-text {
     font-family: 'Playfair Display', serif;
     font-size: 1.8rem; color: #d4a574;
@@ -371,6 +383,7 @@ body {
     .intro-title { font-size: 2.5rem; }
     .event-title { font-size: 2.2rem; }
     .logo-text { font-size: 1.4rem; }
+    .logo-img { width: 130px; height: 130px; }
     .event-details { padding: 20px; }
     .count-box { min-width: 60px; padding: 10px 6px; }
     .count-number { font-size: 1.7rem; }
